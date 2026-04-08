@@ -1,0 +1,19 @@
+# Asterisk logs and runtime files
+*.log
+*.pid
+
+# Audio files — too large for Git; regenerate with scripts/generate-sounds.sh
+sounds/*.ulaw
+sounds/*.wav
+sounds/*.gsm
+
+# SSH keys — never commit these
+*.key
+*.ppk
+*.pem
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
